@@ -1,0 +1,11 @@
+.env
+.env.bak
+*.log
+master_resume.docx
+master_resume.pdf
+tailored_resume.docx
+tailored_resume.pdf
+resume_data.json
+watch_chat.txt
+seen_jobs.txt
+__pycache__/

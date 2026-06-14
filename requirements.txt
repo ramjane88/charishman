@@ -1,0 +1,6 @@
+python-telegram-bot==21.5
+groq
+python-dotenv
+python-docx
+pypdf
+httpx
